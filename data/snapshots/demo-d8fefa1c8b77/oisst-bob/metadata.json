@@ -1,0 +1,172 @@
+{
+ "schema_version": "1.2",
+ "id": "oisst-bob",
+ "kind": "grid",
+ "title": "Monthly sea surface temperature",
+ "data_class": "illustrative",
+ "review_status": "candidate",
+ "approval": null,
+ "provider": "Illustrative data invented for this demonstrator",
+ "source": {
+  "url": "",
+  "page": "",
+  "doi": "",
+  "version": "illustrative"
+ },
+ "citation": "Do not cite. These values were invented for the Bay of Bengal Ocean Data Lab faculty demonstrator. They describe no real event, place or measurement.",
+ "licence": {
+  "name": null,
+  "terms_url": "",
+  "status": "not-applicable",
+  "note": "Invented data. No provider terms apply."
+ },
+ "retrieved_at": null,
+ "generated_at": "2026-12-22T00:00:00Z",
+ "period": {
+  "first": 2016,
+  "last": 2025,
+  "status": "illustrative"
+ },
+ "region": {
+  "west": 80,
+  "east": 100,
+  "south": 5,
+  "north": 23.5,
+  "status": "provisional",
+  "note": "Computing region for this demonstrator. Not a maritime boundary."
+ },
+ "locations": [
+  {
+   "id": "north",
+   "name": "Northern Bay",
+   "latitude": 20.25,
+   "longitude": 90.25
+  },
+  {
+   "id": "west",
+   "name": "Western Bay",
+   "latitude": 15.25,
+   "longitude": 83.25
+  },
+  {
+   "id": "central",
+   "name": "Central Bay",
+   "latitude": 14.25,
+   "longitude": 88.25
+  },
+  {
+   "id": "andaman",
+   "name": "Andaman Sea",
+   "latitude": 11.25,
+   "longitude": 95.25
+  },
+  {
+   "id": "south",
+   "name": "Southern Bay",
+   "latitude": 7.25,
+   "longitude": 86.25
+  }
+ ],
+ "units": {
+  "sst": "degrees Celsius"
+ },
+ "coverage": {
+  "start_utc": "2016-01-01T00:00:00Z",
+  "end_utc": "2025-12-01T00:00:00Z",
+  "records": 118405,
+  "items": [
+   {
+    "label": "Grid",
+    "value": "37 by 40 cells"
+   },
+   {
+    "label": "Average year",
+    "value": "9 complete years, without 2020"
+   }
+  ]
+ },
+ "methods": [
+  "Made by a short program with made-up formulas, to show how the lab would work.",
+  "August 2020 is left empty on purpose, to show how the lab handles a gap."
+ ],
+ "limitations": [
+  "Every value is invented. Do not use it for study, research, safety or navigation.",
+  "A surface map cannot show deeper water.",
+  "A monthly average hides short events."
+ ],
+ "release_id": "demo-d8fefa1c8b77",
+ "resources": [
+  {
+   "path": "grid.json",
+   "media_type": "application/json",
+   "bytes": 617,
+   "sha256": "1de2ed7903c16ce9ff930af4e0ebd8314f1e2ea7f5ec88d1b3a97e73472f727a"
+  },
+  {
+   "path": "sst-2016.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "836e626738c34cb8d7a94cead204feb3482e29601c9465a6b7ac9814486f0f8d"
+  },
+  {
+   "path": "sst-2017.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "7e7ea9050a172ed353048a006b3fa36fcaa061e0a895544f5780b93b4c0083ae"
+  },
+  {
+   "path": "sst-2018.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "663433460fb59e672f8d283f5a3e4e370759ef6d074beedcad927d6e6e0a707b"
+  },
+  {
+   "path": "sst-2019.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "58bcb77b4f26f7ade80ad18353ff42b0f2494634ad422af3d6713f45ca33754f"
+  },
+  {
+   "path": "sst-2020.json",
+   "media_type": "application/json",
+   "bytes": 81439,
+   "sha256": "22519cfeb96c4dad190a301c1dbf11a8f772b66dcf8c515bbcf528fc0d308a6f"
+  },
+  {
+   "path": "sst-2021.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "b97c1fa7fc94534041257637dfacade50ff74e044f2caef51b9dffdab4cefcac"
+  },
+  {
+   "path": "sst-2022.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "c82431d549ff77d810a0f7b39cbb03227645642260043c92eeac3acd60c28888"
+  },
+  {
+   "path": "sst-2023.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "58fcc20bb3b5ffdcaf1c869273365f3cd2c1a2b66a943b374d9fee4d4b4382be"
+  },
+  {
+   "path": "sst-2024.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "6f23d4dfa2db2ae2337f98ff702951b4aabd0d26bc698306c7dacf3ddb787de1"
+  },
+  {
+   "path": "sst-2025.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "f9a82d104fa207da4875ab1224bae889897498f58a5e3a90ee901cd0fbc40e15"
+  },
+  {
+   "path": "sst-average.json",
+   "media_type": "application/json",
+   "bytes": 88836,
+   "sha256": "64ae4a9a35154721031029a2b2157244621baf65f9af7e259b1cc7492472549a"
+  }
+ ]
+}

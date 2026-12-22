@@ -1,0 +1,95 @@
+{
+ "schema_version": "1.2",
+ "id": "ibtracs-bob",
+ "kind": "tracks",
+ "title": "Cyclone tracks",
+ "data_class": "illustrative",
+ "review_status": "candidate",
+ "approval": null,
+ "provider": "Illustrative data invented for this demonstrator",
+ "source": {
+  "url": "",
+  "page": "",
+  "doi": "",
+  "version": "illustrative"
+ },
+ "citation": "Do not cite. These values were invented for the Bay of Bengal Ocean Data Lab faculty demonstrator. They describe no real event, place or measurement.",
+ "licence": {
+  "name": null,
+  "terms_url": "",
+  "status": "not-applicable",
+  "note": "Invented data. No provider terms apply."
+ },
+ "retrieved_at": null,
+ "generated_at": "2026-12-22T00:00:00Z",
+ "period": {
+  "first": 1990,
+  "last": 2025,
+  "status": "illustrative"
+ },
+ "region": {
+  "west": 80,
+  "east": 100,
+  "south": 5,
+  "north": 23.5,
+  "status": "provisional",
+  "note": "Computing region for this demonstrator. Not a maritime boundary."
+ },
+ "wind": {
+  "primary": {
+   "agency": "illustrative",
+   "label": "invented for this demonstrator",
+   "averaging_minutes": 3
+  },
+  "reference": {
+   "agency": "illustrative",
+   "label": "invented for this demonstrator",
+   "averaging_minutes": 3
+  }
+ },
+ "coverage": {
+  "start_utc": "1990-04-24T12:00:00Z",
+  "end_utc": "2025-12-12T12:00:00Z",
+  "records": 7139,
+  "items": [
+   {
+    "label": "Invented systems",
+    "value": "227"
+   },
+   {
+    "label": "Without any wind value",
+    "value": "19"
+   }
+  ]
+ },
+ "units": {
+  "latitude_deg": "degrees north",
+  "longitude_deg": "degrees east",
+  "wind_kt": "knots",
+  "pressure_hpa": "hectopascals",
+  "distance_to_land_km": "kilometres"
+ },
+ "methods": [
+  "Made by a short program with made-up formulas, to show how the lab would work.",
+  "Wind values are missing more often before 2000 on purpose, so that students can practise judging a record."
+ ],
+ "limitations": [
+  "Every value is invented. Do not use it for study, research, safety or navigation.",
+  "No storm here ever happened. Counts and paths say nothing about real cyclones."
+ ],
+ "release_id": "demo-5c0f1701dc88",
+ "resources": [
+  {
+   "path": "tracks.geojson",
+   "media_type": "application/json",
+   "bytes": 132096,
+   "sha256": "150c2da2291964c03e7627a65292664310e9cfed2a1f4462ee3a977d14615b32"
+  },
+  {
+   "path": "observations.csv",
+   "media_type": "text/csv",
+   "bytes": 631111,
+   "sha256": "4b4256be8858bfd49e8795af15699e61ec477c26adddcd1f06542dd0ef74047b"
+  }
+ ]
+}

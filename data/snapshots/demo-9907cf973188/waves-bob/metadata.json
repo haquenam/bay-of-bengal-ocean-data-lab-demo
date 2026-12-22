@@ -1,0 +1,72 @@
+{
+ "schema_version": "1.2",
+ "id": "waves-bob",
+ "kind": "series",
+ "title": "Modelled waves off Cox's Bazar",
+ "data_class": "illustrative",
+ "review_status": "candidate",
+ "approval": null,
+ "provider": "Illustrative data invented for this demonstrator",
+ "source": {
+  "url": "",
+  "page": "",
+  "doi": "",
+  "version": "illustrative"
+ },
+ "citation": "Do not cite. These values were invented for the Bay of Bengal Ocean Data Lab faculty demonstrator. They describe no real event, place or measurement.",
+ "licence": {
+  "name": null,
+  "terms_url": "",
+  "status": "not-applicable",
+  "note": "Invented data. No provider terms apply."
+ },
+ "retrieved_at": null,
+ "generated_at": "2026-12-22T00:00:00Z",
+ "period": {
+  "first": 2023,
+  "last": 2023,
+  "status": "illustrative"
+ },
+ "locations": [
+  {
+   "id": "point",
+   "name": "Open sea off Cox's Bazar",
+   "latitude": 21,
+   "longitude": 91
+  }
+ ],
+ "coverage": {
+  "start_utc": "2023-01-01T00:00:00Z",
+  "end_utc": "2023-12-31T21:00:00Z",
+  "records": 8760,
+  "items": [
+   {
+    "label": "Kind",
+    "value": "Invented, in the style of a wave model"
+   }
+  ]
+ },
+ "units": {
+  "wave_height": "m",
+  "wave_period": "s",
+  "wave_direction": "degrees"
+ },
+ "events": [],
+ "methods": [
+  "Made by a short program with made-up formulas, to show how the lab would work.",
+  "6 March is left empty on purpose."
+ ],
+ "limitations": [
+  "Every value is invented. Do not use it for study, research, safety or navigation.",
+  "Wave direction is where the waves come from."
+ ],
+ "release_id": "demo-9907cf973188",
+ "resources": [
+  {
+   "path": "series.csv",
+   "media_type": "text/csv",
+   "bytes": 479138,
+   "sha256": "7026d208b2553f52222e81f0df1f64b7e9a08963943fc8395d4ef6ceb5680233"
+  }
+ ]
+}

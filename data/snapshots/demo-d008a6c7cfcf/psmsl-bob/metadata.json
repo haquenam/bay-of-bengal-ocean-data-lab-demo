@@ -1,0 +1,80 @@
+{
+ "schema_version": "1.2",
+ "id": "psmsl-bob",
+ "kind": "series",
+ "title": "Monthly sea level at Cox's Bazar",
+ "data_class": "illustrative",
+ "review_status": "candidate",
+ "approval": null,
+ "provider": "Illustrative data invented for this demonstrator",
+ "source": {
+  "url": "",
+  "page": "",
+  "doi": "",
+  "version": "illustrative"
+ },
+ "citation": "Do not cite. These values were invented for the Bay of Bengal Ocean Data Lab faculty demonstrator. They describe no real event, place or measurement.",
+ "licence": {
+  "name": null,
+  "terms_url": "",
+  "status": "not-applicable",
+  "note": "Invented data. No provider terms apply."
+ },
+ "retrieved_at": null,
+ "generated_at": "2026-12-22T00:00:00Z",
+ "period": {
+  "first": 1978,
+  "last": 2000,
+  "status": "illustrative"
+ },
+ "locations": [
+  {
+   "id": "gauge",
+   "name": "Cox's Bazar (invented gauge)",
+   "latitude": 21.45,
+   "longitude": 91.83
+  }
+ ],
+ "coverage": {
+  "start_utc": "1978-01-01T00:00:00Z",
+  "end_utc": "2000-12-01T00:00:00Z",
+  "records": 276,
+  "items": [
+   {
+    "label": "Months with a value",
+    "value": "270 of 276"
+   },
+   {
+    "label": "Doubtful months",
+    "value": "30"
+   }
+  ]
+ },
+ "units": {
+  "sea_level": "mm"
+ },
+ "events": [
+  {
+   "date": "1994-04-01",
+   "text": "In this invented record, the reference level drops by 20 cm in April 1994.",
+   "source": ""
+  }
+ ],
+ "methods": [
+  "Made by a short program with made-up formulas, to show how the lab would work.",
+  "A sudden drop, gaps and doubtful months were put in on purpose, so that students can practise finding them."
+ ],
+ "limitations": [
+  "Every value is invented. Do not use it for study, research, safety or navigation.",
+  "It says nothing about real sea level at Cox's Bazar."
+ ],
+ "release_id": "demo-d008a6c7cfcf",
+ "resources": [
+  {
+   "path": "series.csv",
+   "media_type": "text/csv",
+   "bytes": 13758,
+   "sha256": "5fd85eafaa4a5d08515c4d1242f5183f414aca95c98e1fe498c585d9d6bbf363"
+  }
+ ]
+}
